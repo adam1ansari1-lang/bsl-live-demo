@@ -1,0 +1,12 @@
+# Sign clips belong to BSL SignBank - download them with download_signs.py
+signs/
+
+# Secrets
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

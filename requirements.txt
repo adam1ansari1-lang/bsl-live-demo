@@ -1,0 +1,6 @@
+faster-whisper
+sounddevice
+numpy
+opencv-python
+requests
+anthropic
